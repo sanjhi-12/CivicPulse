@@ -1,0 +1,179 @@
+
+.tracking-resolution-notice {
+  margin-top: 24px;
+  padding: 22px;
+  border: 1px solid #b7d8bd;
+  border-radius: 12px;
+  background: #f0f8f1;
+  color: #234d30;
+}
+
+.tracking-resolution-notice h3 {
+  margin-top: 0;
+}
+
+.tracking-resolution-evidence {
+  margin-top: 20px;
+}
+
+.tracking-evidence-item {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.tracking-evidence-item img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  max-height: 350px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.tracking-evidence-item p {
+  line-height: 1.6;
+}
+
+.tracking-evidence-item small {
+  color: #64748b;
+}
+
+
+/* CITIZEN FEEDBACK SECTION */
+
+.tracking-feedback {
+  margin-top: 28px;
+  padding: 24px;
+  border: 1px solid #dce5df;
+  border-radius: 14px;
+  background: #f8faf8;
+}
+
+.tracking-feedback h3 {
+  margin: 0 0 10px;
+  color: #183b2b;
+  font-size: 21px;
+}
+
+.tracking-feedback > p {
+  margin: 0 0 22px;
+  color: #64736a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.tracking-feedback form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tracking-feedback form > label,
+.tracking-review-fields label {
+  color: #263b30;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tracking-feedback input[type="email"],
+.tracking-review-fields select,
+.tracking-review-fields textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #ccd8cf;
+  border-radius: 8px;
+  background: #fff;
+  color: #263b30;
+  font: inherit;
+  outline: none;
+}
+
+.tracking-feedback input[type="email"]:focus,
+.tracking-review-fields select:focus,
+.tracking-review-fields textarea:focus {
+  border-color: #527b60;
+  box-shadow: 0 0 0 3px rgba(82, 123, 96, 0.12);
+}
+
+.tracking-feedback-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 10px 0;
+  padding: 16px;
+  border: 1px solid #dce5df;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.tracking-feedback-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #34483b;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.tracking-feedback-options input[type="radio"] {
+  accent-color: #315d43;
+  width: 16px;
+  height: 16px;
+}
+
+.tracking-review-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tracking-review-fields textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.tracking-feedback form button {
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #28583d;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.tracking-feedback form button:hover {
+  background: #1d432e;
+}
+
+.tracking-feedback form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tracking-feedback-success {
+  margin-top: 16px;
+  padding: 13px 15px;
+  border: 1px solid #b9d8c1;
+  border-radius: 8px;
+  background: #edf7ef;
+  color: #245b35;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .tracking-feedback {
+    padding: 17px;
+  }
+
+  .tracking-feedback form button {
+    width: 100%;
+  }
+}

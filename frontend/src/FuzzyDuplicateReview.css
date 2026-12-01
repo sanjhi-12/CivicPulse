@@ -1,0 +1,394 @@
+
+.fuzzy-review-page {
+  width: 100%;
+  padding: 24px;
+  color: #202124;
+}
+
+.fuzzy-review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.fuzzy-review-header h2 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.fuzzy-review-header p {
+  margin: 0;
+  max-width: 650px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.fuzzy-run-button,
+.fuzzy-refresh-button {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.fuzzy-run-button {
+  background: #465f46;
+  color: white;
+  white-space: nowrap;
+}
+
+.fuzzy-run-button:hover {
+  background: #354a35;
+}
+
+.fuzzy-run-button:disabled,
+.fuzzy-review-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.fuzzy-refresh-button {
+  background: #f0f1ed;
+  color: #333;
+}
+
+.fuzzy-refresh-button:hover {
+  background: #e4e6df;
+}
+
+.fuzzy-alert {
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.fuzzy-alert-error {
+  background: #fff0f0;
+  color: #a32626;
+  border: 1px solid #f1caca;
+}
+
+.fuzzy-alert-success {
+  background: #eef7ee;
+  color: #2f6b37;
+  border: 1px solid #cce5ce;
+}
+
+.fuzzy-summary-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.fuzzy-summary-card {
+  background: white;
+  border: 1px solid #e7e8e3;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fuzzy-summary-card span {
+  color: #737873;
+  font-size: 13px;
+}
+
+.fuzzy-summary-card strong {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.fuzzy-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.fuzzy-filter-bar label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.fuzzy-filter-bar select {
+  min-width: 190px;
+  padding: 10px 12px;
+  border: 1px solid #d8dcd5;
+  border-radius: 8px;
+  background: white;
+  color: #202124;
+  font-size: 14px;
+}
+
+.fuzzy-candidate-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.fuzzy-candidate-card {
+  background: white;
+  border: 1px solid #e5e7e2;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.fuzzy-candidate-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.fuzzy-candidate-top > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fuzzy-candidate-top strong {
+  font-size: 16px;
+}
+
+.fuzzy-confidence,
+.fuzzy-review-status {
+  display: inline-block;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.fuzzy-confidence.high {
+  background: #fce8e6;
+  color: #a33a2e;
+}
+
+.fuzzy-confidence.medium {
+  background: #fff3d6;
+  color: #8b6515;
+}
+
+.fuzzy-confidence.review {
+  background: #e9edf8;
+  color: #465c96;
+}
+
+.fuzzy-review-status.pending {
+  background: #fff3d6;
+  color: #8b6515;
+}
+
+.fuzzy-review-status.confirmed {
+  background: #e6f4e8;
+  color: #2f6b37;
+}
+
+.fuzzy-review-status.not-duplicate {
+  background: #edf0f4;
+  color: #596273;
+}
+
+.fuzzy-similarity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.fuzzy-similarity-grid > div {
+  background: #f7f8f5;
+  border-radius: 9px;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.fuzzy-similarity-grid span {
+  color: #6c736c;
+  font-size: 13px;
+}
+
+.fuzzy-similarity-grid strong {
+  font-size: 18px;
+}
+
+.fuzzy-complaint-comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 12px;
+}
+
+.fuzzy-complaint {
+  min-width: 0;
+  background: #fbfbf9;
+  border: 1px solid #e8e9e4;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.fuzzy-complaint-id {
+  color: #687368;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.fuzzy-complaint h4 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.fuzzy-complaint p {
+  margin: 0 0 14px;
+  color: #626862;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.fuzzy-complaint-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fuzzy-complaint-meta span {
+  background: #ecefe8;
+  color: #52604f;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 11px;
+}
+
+.fuzzy-vs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #8b9189;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.fuzzy-review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.fuzzy-review-actions button {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.fuzzy-confirm-button {
+  background: #465f46;
+  color: white;
+}
+
+.fuzzy-confirm-button:hover {
+  background: #354a35;
+}
+
+.fuzzy-reject-button {
+  background: #f0f1ed;
+  color: #4d554d;
+}
+
+.fuzzy-reject-button:hover {
+  background: #e3e5df;
+}
+
+.fuzzy-reviewed-info {
+  margin-top: 16px;
+  color: #7a8079;
+  font-size: 12px;
+}
+
+.fuzzy-empty-state {
+  background: white;
+  border: 1px dashed #d8dcd5;
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.fuzzy-empty-state h3 {
+  margin: 0 0 8px;
+}
+
+.fuzzy-empty-state p {
+  margin: 0;
+  color: #747b74;
+}
+
+@media (max-width: 900px) {
+  .fuzzy-summary-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fuzzy-complaint-comparison {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fuzzy-vs {
+    padding: 4px;
+  }
+}
+
+@media (max-width: 600px) {
+  .fuzzy-review-page {
+    padding: 14px;
+  }
+
+  .fuzzy-review-header {
+    flex-direction: column;
+  }
+
+  .fuzzy-summary-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fuzzy-filter-bar {
+    flex-wrap: wrap;
+  }
+
+  .fuzzy-filter-bar select {
+    flex: 1;
+  }
+
+  .fuzzy-candidate-card {
+    padding: 15px;
+  }
+
+  .fuzzy-candidate-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fuzzy-similarity-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

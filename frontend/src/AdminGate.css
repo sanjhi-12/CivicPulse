@@ -1,0 +1,170 @@
+
+.admin-gate {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 520px;
+  padding: 30px 18px;
+  background: #f8f7f2;
+  font-family: inherit;
+}
+
+.admin-gate-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 36px;
+  background: #fff;
+  border: 1px solid #e5e3d9;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(35, 40, 28, 0.06);
+}
+
+.admin-gate-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 24px;
+  color: #fff;
+  background: #586347;
+  border-radius: 14px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.admin-gate-eyebrow {
+  margin: 0 0 10px;
+  color: #7b806a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.admin-gate-card h2 {
+  margin: 0;
+  color: #292d23;
+  font-size: 30px;
+}
+
+.admin-gate-description {
+  margin: 10px 0 26px;
+  color: #77796f;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.admin-gate-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-gate-card label {
+  margin: 0 0 8px;
+  color: #515548;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-gate-card input {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 13px 14px;
+  color: #292d23;
+  background: #fcfbf8;
+  border: 1px solid #e1dfd5;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.admin-gate-card input:focus {
+  outline: 2px solid #a4ad94;
+  outline-offset: 1px;
+}
+
+.admin-gate-card form button {
+  margin-top: 6px;
+  padding: 13px;
+  color: #fff;
+  background: #586347;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.admin-gate-card form button:hover {
+  background: #414b35;
+}
+
+.admin-gate-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-gate-error {
+  margin-bottom: 14px;
+  padding: 11px;
+  color: #8b3c32;
+  background: #f8e9e5;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.admin-gate-footer {
+  margin: 24px 0 0;
+  color: #999a90;
+  font-size: 11px;
+  text-align: center;
+}
+
+.admin-gate-loading {
+  padding: 60px 20px;
+  color: #77796f;
+  text-align: center;
+}
+
+.admin-gate-session {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.admin-gate-session span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #68705b;
+  font-size: 12px;
+}
+
+.admin-gate-dot {
+  width: 8px;
+  height: 8px;
+  background: #7c9865;
+  border-radius: 50%;
+}
+
+.admin-gate-session button {
+  padding: 8px 14px;
+  color: #586347;
+  background: #fff;
+  border: 1px solid #d9d8cf;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .admin-gate-card {
+    padding: 26px;
+  }
+}

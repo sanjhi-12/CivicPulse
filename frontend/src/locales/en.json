@@ -1,0 +1,90 @@
+
+{
+  "nav": {
+    "portal": "CIVIC PORTAL",
+    "report": "Report",
+    "dashboard": "Dashboard",
+    "guidelines": "Guidelines"
+  },
+  "hero": {
+    "eyebrow": "YOUR CITY. YOUR VOICE.",
+    "title": "Make your city",
+    "highlight": "better, together.",
+    "description": "Report a civic issue in your neighbourhood. Your complaint helps make public services more responsive and your community more livable."
+  },
+  "form": {
+    "kicker": "RAISE A CONCERN",
+    "title": "Submit a complaint",
+    "complaintTitle": "Complaint title",
+    "titlePlaceholder": "e.g. Large pothole on main road",
+    "category": "Civic problem category",
+    "selectCategory": "Select a civic problem",
+    "categoryHelp": "Choose the category that best describes your issue.",
+    "description": "Describe the issue",
+    "descriptionPlaceholder": "Tell us what happened, when you noticed it, and how it affects the neighbourhood.",
+    "location": "Location / landmark",
+    "locationPlaceholder": "Street, area, landmark, or ward",
+    "useGps": "◎ Use GPS",
+    "detecting": "Detecting...",
+    "name": "Your name",
+    "namePlaceholder": "Full name",
+    "email": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "evidence": "Capture evidence",
+    "optional": "optional, max 5 MB",
+    "takePhoto": "Take a photo or choose an image",
+    "photoHelp": "JPG, PNG or WEBP · Maximum 5 MB",
+    "cameraHelp": "On supported mobile devices, this may open the rear camera.",
+    "required": "Required fields",
+    "submit": "Submit complaint",
+    "submitting": "Submitting...",
+    "step": "01 / REPORT"
+  },
+  "success": {
+    "title": "Complaint submitted successfully.",
+    "tracking": "Your tracking ID is",
+    "save": "Save it to track your complaint."
+  },
+  "messages": {
+    "unableToSubmit": "Unable to submit complaint.",
+    "somethingWrong": "Something went wrong. Please try again.",
+    "backend": "Make sure the backend is running.",
+    "chooseImage": "Please choose an image file.",
+    "photoSize": "Photo size must be less than 5 MB.",
+    "gpsUnsupported": "GPS is not supported by this browser. Enter your location manually.",
+    "gpsSuccess": "Location detected successfully. You can edit the location field if needed.",
+    "gpsFailed": "Unable to detect your location. Please enter it manually.",
+    "gpsDenied": "Location permission was denied. You can still enter your location manually.",
+    "gpsTimeout": "Location request timed out. Please try again or enter it manually."
+  },
+  "dashboard": {
+    "eyebrow": "CIVIC INTELLIGENCE",
+    "title": "Understand your city.",
+    "highlight": "Improve its services.",
+    "description": "Explore complaint trends, department performance, resolution times, and civic service quality."
+  },
+  "guidelines": {
+    "eyebrow": "CIVICPULSE GUIDE",
+    "title": "A better city",
+    "highlight": "starts with a report.",
+    "description": "Learn how to report civic issues, track complaints, and understand the information displayed by CivicPulse.",
+    "citizens": "FOR CITIZENS",
+    "reportTitle": "How to report an issue",
+    "dashboardGuide": "DASHBOARD GUIDE",
+    "dashboardTitle": "What does the dashboard show?",
+    "reporting": "REPORTING GUIDELINES",
+    "reportingTitle": "Help us keep reports useful",
+    "important": "IMPORTANT TO KNOW",
+    "faq": "Frequently asked questions"
+  },
+  "footer": {
+    "copyright": "© 2026 CivicPulse",
+    "tagline": "Small reports. Meaningful change."
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "marathi": "मराठी"
+  }
+}

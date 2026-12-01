@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: civicpulse_db
+    environment:
+      POSTGRES_USER: civic
+      POSTGRES_PASSWORD: civic_dev_pass
+      POSTGRES_DB: civicpulse
+    ports:
+      - "5432:5432"
+    volumes:
+      - civicpulse_pgdata:/var/lib/postgresql/data
+
+volumes:
+  civicpulse_pgdata:

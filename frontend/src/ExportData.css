@@ -1,0 +1,84 @@
+
+.export-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 32px auto;
+  padding: 26px;
+  color: #292d23;
+  background: #f8f7f2;
+  border: 1px solid #e5e3d9;
+  border-radius: 18px;
+  font-family: inherit;
+}
+
+.export-eyebrow {
+  margin: 0 0 8px;
+  color: #7b806a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.export-info h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.export-info p:last-child {
+  margin: 8px 0 0;
+  color: #77796f;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.export-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.export-controls label {
+  color: #686b60;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.export-controls select {
+  padding: 10px 12px;
+  background: #fff;
+  border: 1px solid #d9d8cf;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 13px;
+}
+
+.export-controls button {
+  padding: 11px 16px;
+  color: #fff;
+  background: #586347;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.export-controls button:hover {
+  background: #414b35;
+}
+
+@media (max-width: 760px) {
+  .export-panel {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .export-controls {
+    width: 100%;
+  }
+}
